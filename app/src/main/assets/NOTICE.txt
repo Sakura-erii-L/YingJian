@@ -1,0 +1,6 @@
+YingJian · 映笺 0.2
+OpenCV 4.13.0  https://opencv.org/  Copyright OpenCV contributors.
+OkHttp 3.14.9 and Okio 1.17.5  https://square.github.io/  Copyright Square, Inc.
+These libraries are distributed under the Apache License, Version 2.0. See Apache-2.0.txt.
+The OpenCV binaries contain third party components. See https://github.com/opencv/opencv/tree/4.13.0/3rdparty
+Android libc++ runtime: LLVM Project, Apache-2.0 with LLVM exceptions.

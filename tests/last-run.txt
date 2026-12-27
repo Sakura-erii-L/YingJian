@@ -1,0 +1,13 @@
+ArMathTest passed
+VisionTest passed: 50-reference index, perspective, tracking, relocalization, loss, negatives, duplicates (3.45s)
+Reference distributed features: 477
+Original: 95 inliers, 45.2 ms initial, quad [0.17380936, 0.10271827, 0.8814478, 0.1713903, 0.8616247, 0.9304258, 0.0827484, 0.77141744]
+Scale 0.75: 54 inliers, 44.3 ms initial, quad [0.17380317, 0.102699265, 0.88214177, 0.17077404, 0.8623264, 0.92976093, 0.08200297, 0.77148587]
+Scale 0.5: 45 inliers, 28.6 ms initial, quad [0.17154378, 0.09950371, 0.88242215, 0.16968933, 0.8596014, 0.92902845, 0.08427151, 0.77205]
+90 degrees clockwise: 94 inliers, 33.1 ms initial, quad [0.8953777, 0.17353499, 0.82686466, 0.8820307, 0.06825994, 0.8611233, 0.22662577, 0.08295342]
+90 degrees counterclockwise: 87 inliers, 33.7 ms initial, quad [0.102239266, 0.82447743, 0.17217048, 0.11796485, 0.92980516, 0.13720904, 0.77200913, 0.91571075]
+AssetTest passed
+DavTest passed
+BaiduAuth local tests passed
+Baidu offline integration tests passed
+TransferTest passed: video and JPEG round trip, truncation, corruption, unsafe entry
